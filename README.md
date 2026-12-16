@@ -59,84 +59,84 @@ The sector is **moderately fragmented and actively consolidating**: legacy datab
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Open-source Identity and Access Management (IAM) solution enabling centralized OIDC/SAML SSO, hardware MFA, and short-lived JWT/certificate issuance for database access proxies.
 
-- **[HashiCorp Vault](https://github.com/hashicorp/vault)** [![GitHub Stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
+- **[HashiCorp Vault](https://github.com/hashicorp/vault)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
   Industry-standard secrets management and encryption-as-a-service platform generating dynamic, short-lived database credentials and Transit envelope encryption.
 
-- **[Infisical](https://github.com/Infisical/infisical)** [![GitHub Stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
+- **[Infisical](https://github.com/Infisical/infisical)** [![GitHub_Stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
   Modern open-source secret management platform featuring dynamic database credential leasing, automatic secret rotation, and end-to-end encryption for engineering teams.
 
-- **[Gitleaks](https://github.com/gitleaks/gitleaks)** [![GitHub Stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
+- **[Gitleaks](https://github.com/gitleaks/gitleaks)** [![GitHub_Stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
   Fast, lightweight SAST tool for detecting hardcoded database URIs, passwords, and API keys in git repositories and CI/CD pipelines.
 
-- **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** [![GitHub Stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
+- **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** [![GitHub_Stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
   Deep-scanning secrets detection engine that finds, classifies, and verifies leaked database credentials across codebases, logs, and object storage.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Flexible open-source Identity Provider (IdP) supporting OIDC, SAML, and LDAP for authenticating engineers into database proxies and internal data tools.
 
-- **[Mozilla SOPS](https://github.com/getsops/sops)** [![GitHub Stars](https://img.shields.io/github/stars/getsops/sops?style=social&color=white)](https://github.com/getsops/sops/stargazers)  
+- **[Mozilla SOPS](https://github.com/getsops/sops)** [![GitHub_Stars](https://img.shields.io/github/stars/getsops/sops?style=social&color=white)](https://github.com/getsops/sops/stargazers)  
   Open-source encrypted file editor supporting AWS KMS, GCP KMS, Azure Key Vault, and age/PGP for safely storing database connection configurations in GitOps repositories.
 
-- **[Teleport (Community Edition)](https://github.com/gravitational/teleport)** [![GitHub Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport (Community Edition)](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Leading open-source identity-aware access proxy replacing static database passwords with short-lived certificates, MFA, RBAC, and complete SQL query session recordings.
 
-- **[Casbin](https://github.com/casbin/casbin)** [![GitHub Stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
+- **[Casbin](https://github.com/casbin/casbin)** [![GitHub_Stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
   Powerful open-source authorization library supporting ACL, RBAC, and ABAC access control models across Go, Python, Node.js, Java, and Rust services.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Unified open-source XDR and SIEM platform ingesting database audit logs (`pgAudit`, MySQL/MariaDB Audit, MongoDB) for real-time intrusion alerting and compliance reporting.
 
-- **[Cryptomator](https://github.com/cryptomator/cryptomator)** [![GitHub Stars](https://img.shields.io/github/stars/cryptomator/cryptomator?style=social&color=white)](https://github.com/cryptomator/cryptomator/stargazers)  
+- **[Cryptomator](https://github.com/cryptomator/cryptomator)** [![GitHub_Stars](https://img.shields.io/github/stars/cryptomator/cryptomator?style=social&color=white)](https://github.com/cryptomator/cryptomator/stargazers)  
   Open-source client-side encryption tool protecting cloud-synced files, database dumps, and backup snapshots at rest.
 
-- **[cert-manager](https://github.com/cert-manager/cert-manager)** [![GitHub Stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
+- **[cert-manager](https://github.com/cert-manager/cert-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
   Cloud-native Kubernetes X.509 certificate controller automating mutual TLS (mTLS) certificate issuance and rotation between application pods and database clusters.
 
-- **[Trino](https://github.com/trinodb/trino)** [![GitHub Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+- **[Trino](https://github.com/trinodb/trino)** [![GitHub_Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
   Distributed SQL query engine supporting OPA and Apache Ranger plugins for centralized query authorization, row filtering, and column masking across heterogeneous databases.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF-graduated policy-as-code engine (`Rego`) integrated with Trino, API gateways, and database proxies to evaluate fine-grained attribute-based query authorization in real time.
 
-- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub Stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub_Stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
   Linux Foundation open-source fork of HashiCorp Vault providing dynamic, short-lived database credentials (PostgreSQL, MySQL, MongoDB, Oracle, MSSQL) and Transit encryption-as-a-service.
 
-- **[SQLCipher (Zetetic)](https://github.com/sqlcipher/sqlcipher)** [![GitHub Stars](https://img.shields.io/github/stars/sqlcipher/sqlcipher?style=social&color=white)](https://github.com/sqlcipher/sqlcipher/stargazers)  
+- **[SQLCipher (Zetetic)](https://github.com/sqlcipher/sqlcipher)** [![GitHub_Stars](https://img.shields.io/github/stars/sqlcipher/sqlcipher?style=social&color=white)](https://github.com/sqlcipher/sqlcipher/stargazers)  
   Widely adopted open-source SQLite extension providing transparent, full-database 256-bit AES encryption for embedded, mobile, and edge data stores.
 
-- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub Stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
+- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub_Stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
   High-performance open-source MySQL/MariaDB proxy supporting TLS termination, query firewall rules, SQL injection blocking, and traffic routing.
 
-- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub_Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
   CNCF-incubating Relationship-Based Access Control (ReBAC) engine inspired by Google Zanzibar for fine-grained authorization checks before querying databases.
 
-- **[Cerbos](https://github.com/cerbos/cerbos)** [![GitHub Stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
+- **[Cerbos](https://github.com/cerbos/cerbos)** [![GitHub_Stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
   Cloud-native open-source authorization engine enabling applications to enforce fine-grained Attribute-Based Access Control (ABAC) policies before executing database queries.
 
-- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub Stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
   Lightweight PostgreSQL connection pooler supporting TLS termination, SCRAM-SHA-256 authentication, and centralized connection governance.
 
-- **[HashiCorp Boundary](https://github.com/hashicorp/boundary)** [![GitHub Stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
+- **[HashiCorp Boundary](https://github.com/hashicorp/boundary)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
   Open-source identity-based access management proxy providing secure, dynamic credential injection and session brokering for databases and private hosts without exposing networks or secrets.
 
-- **[pgAudit](https://github.com/pgaudit/pgaudit)** [![GitHub Stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
+- **[pgAudit](https://github.com/pgaudit/pgaudit)** [![GitHub_Stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
   PostgreSQL Audit Extension providing detailed session and object-level audit logging required for PCI-DSS, HIPAA, and SOC 2 compliance.
 
-- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub Stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
   Industry-standard open-source data security framework providing tag-based access control, row-level filtering, dynamic column masking, and centralized audit logs across lakehouses and Trino.
 
-- **[Hoop.dev](https://github.com/hoophq/hoop)** [![GitHub Stars](https://img.shields.io/github/stars/hoophq/hoop?style=social&color=white)](https://github.com/hoophq/hoop/stargazers)  
+- **[Hoop.dev](https://github.com/hoophq/hoop)** [![GitHub_Stars](https://img.shields.io/github/stars/hoophq/hoop?style=social&color=white)](https://github.com/hoophq/hoop/stargazers)  
   Open-source identity-aware access gateway for databases and infrastructure offering zero-trust session auditing, AI-assisted PII data masking on query outputs, and Slack approval workflows.
 
-- **[Google Tink (Go)](https://github.com/tink-crypto/tink-go)** [![GitHub Stars](https://img.shields.io/github/stars/tink-crypto/tink-go?style=social&color=white)](https://github.com/tink-crypto/tink-go/stargazers)  
+- **[Google Tink (Go)](https://github.com/tink-crypto/tink-go)** [![GitHub_Stars](https://img.shields.io/github/stars/tink-crypto/tink-go?style=social&color=white)](https://github.com/tink-crypto/tink-go/stargazers)  
   Multi-language, misuse-resistant cryptographic library created by Google security engineers for implementing envelope encryption, AEAD field-level database encryption, and key rotation.
 
-- **[pg_tde (Percona)](https://github.com/percona/pg_tde)** [![GitHub Stars](https://img.shields.io/github/stars/percona/pg_tde?style=social&color=white)](https://github.com/percona/pg_tde/stargazers)  
+- **[pg_tde (Percona)](https://github.com/percona/pg_tde)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/pg_tde?style=social&color=white)](https://github.com/percona/pg_tde/stargazers)  
   Open-source Transparent Data Encryption (TDE) access method extension for PostgreSQL encrypting table data, indexes, and WAL files at rest with KMIP/Vault key rotation.
 
 ---

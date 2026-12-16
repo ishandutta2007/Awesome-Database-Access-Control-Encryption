@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[StrongDM](https://strongdm.com)**  
-
-  Zero-trust Privileged Access Management (PAM) and infrastructure access proxy centralizing SSO/MFA authentication, just-in-time permissions, and full SQL session recording across databases and clusters.
-
-
-
-- **[Oracle Database Vault & Transparent Data Encryption (TDE)](https://oracle.com)**  
-
-  Enterprise database security suite enforcing separation-of-duties realms (preventing even privileged DBAs from viewing sensitive application data) alongside hardware-accelerated TDE.
-
-
-
-- **[HCP Vault (HashiCorp Cloud Platform Vault)](https://hashicorp.com)**  
-
-  Managed secrets management and encryption-as-a-service platform generating short-lived, auto-revoking database credentials and Transit envelope encryption keys.
-
-
-
-- **[Teleport Enterprise](https://goteleport.com)**  
-
-  Identity-first infrastructure access platform issuing short-lived X.509 certificates for PostgreSQL, MySQL, MongoDB, SQL Server, and Redis with per-query audit logging.
-
-
-
-- **[Cyral (Acquired by Varonis)](https://cyral.com)**  
-
-  Cloud-native database activity monitoring (DAM) and stateless data proxy enforcing SSO authentication, dynamic row/column masking, and real-time query governance.
-
-
-
-- **[Imperva Data Security Fabric](https://imperva.com)**  
-
-  Enterprise database security and compliance suite providing real-time Database Activity Monitoring (DAM), anomaly detection, virtual patching, and automated audit reporting.
-
-
-
-- **[Thales CipherTrust Data Security Platform](https://thalesgroup.com)**  
-
-  Enterprise Transparent Data Encryption (TDE), centralized KMIP key management, and format-preserving tokenization suite for hybrid cloud and on-premises databases.
-
-
-
-- **[Satori](https://satoricyber.com)**  
-
-  Data Security Platform operating as a transparent proxy over cloud warehouses and databases to enforce universal access controls, dynamic PII masking, and query auditing.
-
-
-
-- **[Akeyless](https://akeyless.io)**  
-
-  SaaS-based Distributed Fragments Cryptography (DFC) secrets management platform delivering zero-knowledge key management, dynamic DB credentials, and KMS encryption.
-
-
-
-- **[IBM Security Guardium](https://ibm.com)**  
-
-  Enterprise data protection and compliance platform offering real-time database activity monitoring, vulnerability assessments, and encryption across hybrid data estates.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[IBM Security Guardium](https://ibm.com)** | Enterprise data protection and compliance platform offering real-time database activity monitoring, vulnerability assessments, and encryption across hybrid data estates. | ~$3,600/year per Resource Unit (Cryptography Manager module; full suite via enterprise quote) | 30-day free trial (AWS Marketplace) or 90-day evaluation license (Db2 environments) | ~$69.8B TTM revenue (~$253B market cap, IBM) |
+| **[Oracle Database Vault & Transparent Data Encryption (TDE)](https://oracle.com)** | Enterprise database security suite enforcing separation-of-duties realms alongside hardware-accelerated TDE. | $11,500/processor or $230/user (Database Vault); $15,000/processor or $300/user (Advanced Security/TDE), plus 22% annual support | Always Free OCI tier (small Autonomous DB & Compute VMs) + 30-day OCI trial ($300 credits); non-prod Developer/Evaluation license | ~$57B+ annual revenue (Oracle) |
+| **[Thales CipherTrust Data Security Platform](https://thalesgroup.com)** | Enterprise Transparent Data Encryption (TDE), centralized KMIP key management, and format-preserving tokenization suite for hybrid cloud and on-premises databases. | Custom enterprise quote (modular appliance/cloud licensing) | Free-forever Community Edition (CipherTrust Manager CE, Data Protection Gateway, K8s TDE); 30- to 90-day free trials for cloud/enterprise modules | ~$24B–$25B annual revenue (~$60B market cap, Thales Group) |
+| **[HCP Vault (HashiCorp Cloud Platform Vault)](https://hashicorp.com)** | Managed secrets management and encryption-as-a-service platform generating short-lived, auto-revoking database credentials and Transit envelope encryption keys. | ~$1.58/hr (~$1,150/month) per production cluster + ~$73/month per active Vault client | $500 HCP trial credit for new sign-ups; self-hosted Vault Community Edition is free forever (BSL 1.1 license, self-managed) | ~$650M annual revenue; acquired by IBM for $6.4B |
+| **[Cyral (Acquired by Varonis)](https://cyral.com)** | Cloud-native database activity monitoring (DAM) and stateless data proxy enforcing SSO authentication, dynamic row/column masking, and real-time query governance. | Custom enterprise quote (per-user / data asset & module licensing) | Guided Proof of Concept (PoC) / Risk Assessment trial via Varonis sales | ~$716M TTM revenue (~$5.6B market cap, Varonis) |
+| **[Imperva Data Security Fabric](https://imperva.com)** | Enterprise database security and compliance suite providing real-time Database Activity Monitoring (DAM), anomaly detection, virtual patching, and automated audit reporting. | Custom enterprise quote (per data store, traffic volume, and modules) | Guided Proof of Concept (PoC) / risk assessment (30-day trials available on select Imperva cloud products) | ~$500M annual revenue; acquired by Thales for $3.6B |
+| **[Teleport Enterprise](https://goteleport.com)** | Identity-first infrastructure access platform issuing short-lived X.509 certificates for PostgreSQL, MySQL, MongoDB, SQL Server, and Redis with per-query audit logging. | ~$50,000–$100,000/year starting enterprise package (scales by MAUs & protected resources) | 14- to 30-day free trial for Teleport Cloud/Enterprise; free-forever Community Edition (self-hosted, basic features) | $1.1B valuation (Series C) |
+| **[Akeyless](https://akeyless.io)** | SaaS-based Distributed Fragments Cryptography (DFC) secrets management platform delivering zero-knowledge key management, dynamic DB credentials, and KMS encryption. | $0/month (Free Tier); custom quote for Enterprise | Free-forever tier: up to 5 clients, 500–2,000 static secrets, ~5 dynamic/rotated secrets, 1 gateway cluster, 3-day audit log retention | ~$260M est. valuation (~$80M raised) |
+| **[StrongDM](https://strongdm.com)** | Zero-trust Privileged Access Management (PAM) and infrastructure access proxy centralizing SSO/MFA authentication, just-in-time permissions, and full SQL session recording across databases and clusters. | ~$50/user/month (typically billed annually, often 20-user minimum) | 14-day free trial / guided PoC via StrongDM or AWS Marketplace | ~$38.6M est. annual revenue (~$76.1M raised; acquired by Delinea) |
+| **[Satori](https://satoricyber.com)** | Data Security Platform operating as a transparent proxy over cloud warehouses and databases to enforce universal access controls, dynamic PII masking, and query auditing. | ~$95,000/year average starting contract (custom enterprise quote) | Guided Proof of Concept (PoC) / free trial via Satori sales | ~$1M–$10M est. revenue; acquired by Commvault for $28.25M |
 
 
 
